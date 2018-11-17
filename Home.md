@@ -233,3 +233,4 @@ The permissions are set up automatically
 * multicolor.set: Owner | Admin 
 * vote.close: * 
 * spam: Owner
+* vkick: Owner | Admin 
