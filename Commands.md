@@ -32,6 +32,11 @@ Sets, removes or lists autoroles(An autorole is a role which is given to a user 
 (see Permission autorole in the standard permissions)
 Syntax: --autorole add/remove \<name of the role\>, list
 
+* --voicekick:
+kicks a user out of a voice Channel
+(see Permission vkick in the standard permissions)
+Syntax: --voicekick\<user\>
+
 * --vkick:
 kicks a user out of a voice Channel
 (see Permission vkick in the standard permissions)
