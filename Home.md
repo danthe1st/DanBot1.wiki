@@ -235,7 +235,7 @@ The permissions are set up automatically
 * vkick: Owner | Admin 
 
 
-##Programm your own Plugins:
+## Programm your own Plugins:
 
 * Create a new Maven Project
 
