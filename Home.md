@@ -56,13 +56,6 @@ Syntax: --tban \<time\> \<victim\> (\<reason\>)
 bans a user (see Permission ban in the standard permissions)
 Syntax: --ban \<victim\> (\<reason\>)
 
-* --nospam:
-controls the spam protection
-setup/change spam protection: add
-action can be delete(only delete messages), kick(kicks the Spammer) or ban(bans the spammer)
-delete spam protection: remove
-Syntax: "+nospam+"[add \<action\> \<tries\> \<time\>, remove]
-
 * --vkick
 kicks a user out of a voice Channel
 Syntax: --vkick \<user\>
