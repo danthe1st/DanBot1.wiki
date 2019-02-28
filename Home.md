@@ -245,5 +245,5 @@ The permissions are set up automatically
 * Commands should implement the Interface commands.BotCommand
 * Listeners should be annotated with @io.github.danthe1st.danbot1.listeners.BotListener
 * Listeners should extend net.dv8tion.jda.core.hooks.ListenerAdapter
-* You can run the Bot by executing core.Main.main(String[] args);
+* You can run the Bot by executing io.github.danthe1st.danbot1.core.Main.main(String[] args);
 * you can export the plugin as a normal JAR File, but the Commands and Listeners should be accessible and should hava a no-args-Constructor.
