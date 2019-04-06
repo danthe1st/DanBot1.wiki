@@ -136,6 +136,16 @@ Writes information about a member of the guild
 (see Permission userinfo in the standard permissions)
 Syntax: --user \<username, nickname or id\>
 
+* --userphone
+opens/closes an userphone connection
+(see Permission *userphone* in Command perm get)
+*Syntax*: "+prefix+"userphone open/close"
+
+* --vbridge
+opens/closes an userphone connection
+(see Permission *userphone* in Command perm get)
+*Syntax*: "+prefix+"userphone open/close"
+
 
 ### DanBot1 Moderation Command:
 * --perm:
@@ -186,6 +196,7 @@ Command to prevent users from using the bot globally
 
 * --sudo:
 executes Commands as another User
+
 
 ## Standard Permissions
 DanBot1 uses Discord Roles for its Permission System.
