@@ -158,16 +158,6 @@ set or show the Logger Channel
 (see Permission logger(.set/show) in the standard permissions)
 Syntax: --cmdLogger show, set \<new cmdLogger\>
 
-* --stop:
-Emergancy-stopps the Bot
-(see Permission stop in the standard permissions)
-Syntax: --stop
-
-* --restart:
-restarts the bot
-(see Permission restart in the standard permissions)
-Syntax: --restart
-
 * --prefix:
 set or show the preifx
 (see Permissions perfix(.show/set) in the standard permissions)
@@ -183,6 +173,23 @@ Set or unset or list channels which are duplicated when somebody joins
 (see Permission autochannel in the standard permissions)
 Syntax: --autochannel set/add \<ID of the AutoChannel\>, remove/unset/rem/delete/del \<ID of the AutoChannel\>, list
 
+* --lang:
+Sets or shows the language for the Discord Server
+`Language`, `Country` and `Variant` should be valid shortcuts (e.g. `en`)
+(see Permission *changeLanguage* in the standard permissions)
+*Syntax*: --lang get, set \<Language\> (\<country\> (\<Variant\>))
+
+* --chlang:
+Sets or shows the language for the Discord Server
+`Language`, `Country` and `Variant` should be valid shortcuts (e.g. `en`)
+(see Permission *changeLanguage* in the standard permissions)
+*Syntax*: --lang get, set \<Language\> (\<country\> (\<Variant\>))
+
+* --changelanguage:
+Sets or shows the language for the Discord Server
+`Language`, `Country` and `Variant` should be valid shortcuts (e.g. `en`)
+(see Permission *changeLanguage* in the standard permissions)
+*Syntax*: --lang get, set \<Language\> (\<country\> (\<Variant\>))
 
 ### Admin Command - only bot-admin:
 * --reload:
@@ -196,6 +203,12 @@ Command to prevent users from using the bot globally
 
 * --sudo:
 executes Commands as another User
+
+* --stop:
+Emergancy-stopps the Bot
+
+* --restart:
+restarts the bot
 
 
 ## Standard Permissions
@@ -237,6 +250,7 @@ The permissions are set up automatically
 * vote.close: * 
 * spam: Owner
 * vkick: Owner | Admin 
+* changeLanguage: Owner | Admin 
 
 ## Installing Plugins
 
