@@ -68,7 +68,7 @@ Syntax: --motd ((set )\<new motd\>)
 
 * --help:
 Show this help
-Syntax: --help
+Syntax: --help (<Command/Command Type>)
 
 * --music:
 Play one or more youTube video in the audio channel you are OR
