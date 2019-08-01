@@ -233,13 +233,11 @@ The permissions are set up automatically
 * unnick.others: Owner | Admin 
 * vote.create: * 
 * motd: * 
-* restart: Owner | Admin 
 * motd.change: * 
 * say: * 
 * autorole: Owner | Admin 
 * perm.get: * 
 * clearChat: Owner | Admin 
-* stop: Owner | Admin 
 * kick: Owner 
 * prefix.show: * 
 * autoChannel: Owner | Admin 
